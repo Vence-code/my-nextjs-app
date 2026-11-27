@@ -10,11 +10,7 @@ export default function HomePage() {
         Welcome to the Home Page
       </h1>
       <p className="text-slate-600 max-w-lg mx-auto mb-8 leading-relaxed">
-        This project demonstrates client-side navigation between pages using the{" "}
-        <code className="bg-slate-100 text-indigo-600 px-1.5 py-0.5 rounded text-sm">
-          &lt;Link&gt;
-        </code>{" "}
-        component without full page reloads.
+        Updated
       </p>
       <div className="flex justify-center gap-4">
         <Link
